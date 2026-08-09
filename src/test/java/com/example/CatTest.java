@@ -34,7 +34,7 @@ public class CatTest {
     //Проверка получения еды кошкой
     @Test
     public void getFoodTest() throws Exception {
-        List<String> expectedFood = List.of("Мясо", "Рыба");
+        List<String> expectedFood = List.of("Животные", "Птицы", "Рыба");
         Mockito.when(feline.eatMeat()).thenReturn(expectedFood);
         Cat cat = new Cat(feline);
         Assert.assertEquals(expectedFood, cat.getFood());
