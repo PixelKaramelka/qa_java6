@@ -8,7 +8,7 @@ public class LionAlex extends Lion {
         super(feline, "Самец");
     }
 
-    public List<String> getFriends() throws Exception {
+    public List<String> getFriends() {
         return List.of(
                 "Марти",
                 "Глория",
@@ -16,7 +16,7 @@ public class LionAlex extends Lion {
         );
     }
 
-    public String getPlaceOfLiving() throws Exception {
+    public String getPlaceOfLiving() {
         return "Нью-Йоркский зоопарк";
     }
 

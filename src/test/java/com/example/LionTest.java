@@ -62,13 +62,16 @@ public class LionTest {
         Assert.assertFalse(lion.doesHaveMane());
     }
 
-    //Проверяем ошибку при некорректном поле животного
+    // Проверяем ошибку при некорректном поле животного
     @Test
     public void exceptionSexTest() {
-        Exception exception = assertThrows(Exception.class, () -> new Lion(feline, "Неизвестно")
+        Exception exception = assertThrows(
+                Exception.class,
+                () -> new Lion(feline, "Неизвестно")
         );
-        String expectedException = "Используйте допустимые значения пола животного - самец или самка";
-        Assert.assertEquals(expectedException, exception.getMessage());
-    }
 
-    }
+        String expectedException =
+                "Используйте допустимые значения пола животного - самец или самка";
+
+        Assert.assertEquals(expectedException, exception.getMessage());
+    }}
