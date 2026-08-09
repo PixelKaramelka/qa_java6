@@ -1,0 +1,7 @@
+/.idea/
+target/*
+!target/site/
+!target/site/jacoco/
+!target/site/jacoco/**
+.DS_Store
+**/.DS_Store
